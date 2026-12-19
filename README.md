@@ -44,13 +44,29 @@ The project collected information for 1,000 books, including:
 - Missing Values: 0
 - Duplicate Records: 0
 
+  ```markdown
+## Data Visualizations
+
+### Top 10 Book Categories
+![Top 10 Book Categories](top_10_book_categories.png)
+
+### Book Price Distribution
+![Book Price Distribution](book_price_distribution.png)
+
+### Book Rating Distribution
+![Book Rating Distribution](book_rating_distribution.png)
+
+### Average Price by Category
+![Average Price by Category](average_price_by_category.png)
+
 ## How to Run
 
 1. Clone or download this repository.
-2. Install dependencies:
 
-```bash
-pip install -r requirements.txt
+2. Install the required dependencies:
+
+   ```bash
+   pip install -r requirements.txt
 ```
 
 3. Run the project:
